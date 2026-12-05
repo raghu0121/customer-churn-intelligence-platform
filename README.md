@@ -183,3 +183,161 @@ The selected model is a tuned Random Forest Classifier.
 ## 8. Model Evaluation
 
 The selected model configuration was evaluated on a stratified held-out test partition containing 1,009 customer
+
+## 9. Interactive Web Application
+
+The Gradio application provides interactive customer information entry, automatic preprocessing, estimated churn risk, threshold-based classification and illustrative retention recommendations.
+
+### Manual Application Testing
+
+| Test scenario | Estimated churn probability | Prediction |
+|---|---:|---|
+| High-risk customer | 62.02% | CHURN |
+| Low-risk customer | 2.58% | STAY |
+
+Both fictional customer profiles were successfully tested in the original modernization environment.
+
+## 10. Technologies Used
+
+- Python 3.12
+- Pandas and NumPy
+- Scikit-learn
+- Matplotlib
+- Joblib
+- Gradio
+- Git and GitHub
+- VS Code
+
+## 11. Project Structure
+
+```text
+customer-churn-intelligence-platform/
+├── src/
+│   ├── app/
+│   │   └── app.py
+│   └── churn/
+│       └── Machine learning and analytics modules
+├── reports/
+│   ├── metrics/
+│   │   ├── final_evaluation.json
+│   │   └── selected_model.json
+│   └── model_evaluation_report.md
+├── requirements-modern.txt
+├── .gitignore
+└── README.md
+```
+
+Historical notebooks, raw datasets, trained model artifacts and original development history are excluded from this portfolio repository.
+
+## 12. Installation and Execution
+
+Create a Python 3.12 virtual environment using Windows Command Prompt:
+
+```cmd
+py -3.12 -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements-modern.txt
+```
+
+The original authorized labelled dataset must be placed at:
+
+```text
+src/notebook/data/clean_train.csv
+```
+
+The dataset is not distributed with this repository. The export workflow verifies its fingerprint against the recorded evaluation results.
+
+Generate the trained pipeline:
+
+```cmd
+python -m src.churn.model_serialization
+```
+
+The generated artifact is stored locally at `artifacts/churn_pipeline.joblib`.
+
+Launch the application:
+
+```cmd
+python -m src.app.app
+```
+
+Open http://127.0.0.1:7860 in a web browser.
+
+Only trusted serialized model artifacts should be loaded.
+
+## 13. Modernization Contributions
+
+- Migration to a modern Python environment
+- Modular data loading and validation
+- Exploratory data analysis
+- Leakage-aware preprocessing pipelines
+- Stratified cross-validation
+- Class imbalance evaluation
+- Hyperparameter tuning
+- Classification threshold optimization
+- Held-out model evaluation
+- Preprocessing robustness testing
+- Unified pipeline serialization
+- Interactive Gradio application
+- Technical documentation
+
+These contributions describe the December 2026 modernization rather than claiming original authorship of the historical project.
+
+### Supporting Reports
+
+- [Final evaluation results](reports/metrics/final_evaluation.json)
+- [Selected model configuration](reports/metrics/selected_model.json)
+- [Technical evaluation report](reports/model_evaluation_report.md)
+
+## 14. Limitations
+
+- Generalization beyond the historical telecommunications dataset has not been established.
+- Exploratory analysis included the complete labelled dataset before final model evaluation.
+- Predicted probabilities have not been calibrated.
+- The application uses a controlled refit of the evaluated model configuration.
+- Application testing is limited to basic manual scenarios.
+- Retention recommendations are illustrative rather than validated business interventions.
+- Comparable historical model performance has not been independently verified.
+- The separate portfolio repository has not undergone independent installation testing.
+- Full reproducibility requires authorized access to the original dataset.
+- Production deployment and modern containerization are outside the completed scope.
+
+## 15. Original Source and Attribution
+
+The historical internship project is based on ChurnPredict Pro, originally developed by Solomon Nyamson.
+
+Original repository: https://github.com/snyamson/P4-ChurnPredict-Pro
+
+Original author: Solomon Nyamson
+
+The original README declares the MIT License. However, the corresponding license file and applicable redistribution permissions have not been independently confirmed.
+
+The historical documentation and development history are preserved in a separate private internship archive.
+
+## 16. Academic Portfolio Purpose
+
+This project demonstrates practical experience in applied machine learning, customer analytics, statistical analysis, model evaluation, modular software development and responsible interpretation of predictive models.
+
+It forms part of an academic portfolio for postgraduate study and Erasmus Mundus 2027 applications.
+
+## 17. Project Status
+
+| Milestone | Status |
+|---|---|
+| Machine learning modernization | Completed |
+| Model evaluation | Completed |
+| Model serialization | Completed |
+| Local application integration | Completed |
+| Basic application testing | Completed |
+| Technical documentation | Completed |
+| Production deployment | Not completed |
+| Independent portfolio testing | Pending |
+| Public redistribution permission | Pending confirmation |
+
+---
+
+**Customer Churn Intelligence Platform**
+
+C-DAC Internship Project Modernization | December 2026
+
+Academic Portfolio | Erasmus Mundus 2027
