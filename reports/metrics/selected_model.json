@@ -1,0 +1,47 @@
+{
+    "model_name": "Random Forest Tuned",
+    "threshold": 0.33,
+    "selection_metric": "f1",
+    "selection_method": "Five-fold pooled out-of-fold predictions",
+    "random_state": 42,
+    "test_size": 0.2,
+    "training_observations": 4034,
+    "development_metrics": {
+        "accuracy": 0.7791274169558751,
+        "balanced_accuracy": 0.7707865540756913,
+        "precision": 0.5621508379888268,
+        "recall": 0.7530402245088869,
+        "f1": 0.6437425029988004,
+        "roc_auc": 0.8500461416873187,
+        "average_precision": 0.6670773709267507
+    },
+    "confusion_matrix": {
+        "true_negatives": 2338,
+        "false_positives": 627,
+        "false_negatives": 264,
+        "true_positives": 805
+    },
+    "model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": "log2",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 4,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "held_out_evaluation_completed": false,
+    "probability_calibration_completed": false
+}
